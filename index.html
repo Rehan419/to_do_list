@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional To-Do App</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1><i class="fa-solid fa-list-check"></i> To-Do List</h1>
+            <p>Stay organized and productive every day.</p>
+        </header>
+
+        <!-- Add Task -->
+        <div class="todo-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add
+            </button>
+
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks..."
+            >
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="card">
+                <h3 id="totalTasks">0</h3>
+                <span>Total</span>
+            </div>
+
+            <div class="card">
+                <h3 id="activeTasks">0</h3>
+                <span>Active</span>
+            </div>
+
+            <div class="card">
+                <h3 id="completedTasks">0</h3>
+                <span>Completed</span>
+            </div>
+
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList" class="task-list">
+
+            <!-- JavaScript will insert tasks here -->
+
+        </ul>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state">
+
+            <i class="fa-regular fa-face-smile"></i>
+
+            <h2>No Tasks Yet</h2>
+
+            <p>
+                Add your first task and start being productive!
+            </p>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            <button id="clearCompleted">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Clear Completed
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Edit Modal -->
+
+    <div id="editModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Edit Task</h2>
+
+            <input
+                type="text"
+                id="editInput"
+                placeholder="Edit your task..."
+            >
+
+            <div class="modal-buttons">
+
+                <button id="saveEdit">
+
+                    Save
+
+                </button>
+
+                <button id="cancelEdit">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Toast -->
+
+    <div id="toast" class="toast">
+
+        Task Added Successfully
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
